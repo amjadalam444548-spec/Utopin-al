@@ -1,0 +1,9 @@
+{
+  "name": "Utopian AI",
+  "short_name": "Utopian AI",
+  "description": "Private personal AI Android app development studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a"
+}

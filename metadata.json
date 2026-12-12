@@ -1,0 +1,6 @@
+{
+  "name": "Utopian AI",
+  "description": "Professional AI-powered Android application development studio with persistent workspaces, live interactive preview, incremental GitHub synchronization, and Google Play release management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
